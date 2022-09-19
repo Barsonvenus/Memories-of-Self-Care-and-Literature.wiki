@@ -1,5 +1,3 @@
-# Will this break my game?
-
 In short: probably not, but it's good MAS practise to make backups, or to even use dev installs. Monika does ask nicely for you to make backups!
 
 The longer story:
