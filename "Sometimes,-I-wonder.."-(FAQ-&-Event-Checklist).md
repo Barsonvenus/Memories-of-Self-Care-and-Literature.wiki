@@ -167,3 +167,15 @@ A: Considering the former: In principle, yes. For the latter, if you have any co
 This project was the result of writing as a hobby; I mostly learned how to make this mod by reverse-engineering current MAS work and documentation, Ren'py questions on Lemma Soft Forums, Stackoverflow, and the MAS community. 
 There's nobody to specifically thank (in part because I've forgotten where exactly I've dug up some code, for instance the weighted choices code which I remember from being Lemma Soft, but I'm not 100% how original it is.)
 
+# Will this break my game?
+
+**Will this break my game?**
+
+In short: probably not, but it's good MAS practise to make backups, or to even use dev installs. Monika does ask nicely for you to make backups!
+
+The longer story:
+
+- No affection changes means this submod shouldn't screw up affection
+- Mostly no reliance on important event code (aside from reference checks to see if a important event has triggered)
+- Releases are tested personally months ahead of release, and often are tested ahead of time through volunteers as well
+- Because it's pretty much all dialogue, it should survive any changes made to MAS unless MAS itself makes large changes to how it handles it's base topic codes
