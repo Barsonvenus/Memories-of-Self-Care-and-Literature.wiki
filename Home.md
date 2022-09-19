@@ -2,7 +2,7 @@ Hello, and welcome to Metaverse Enterprise Solutions' "On-Task Logstical Evaluat
 
 'Welcome, **[INSERT NAME HERE]**!
 We thank you for your interest in joining our team.
-We're excited to profit off your exciting work on the cutting edge field of **[INSERT SCIENTIFIC EXPERTISE HERE.]**
+We're excited to profit off your exciting work on the cutting edge field of **[INSERT SCIENTIFIC EXPERTISE HERE]**.
 As part of our rigorious testing and interview process to single yourself out from what we're sure is a pool of geniuses and wunderkinds,
 We'll have you undergo a simple test!
 Simply make sure that this **[INSERT TEST PROGRAM HERE]** performs to **[INSERT PERFORMATIVE-RELATIVE-REALITY-SPECIFICATIONS HERE]** and that all events trigger
