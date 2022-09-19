@@ -125,12 +125,6 @@ A:	(Note that these bullet points may not all apply to existing content)
 -	While not the case for every event, on average events are longer than what you would see in base MAS.
 - 	There are no triggers for a despondent Monika. This submod assumes you care for her greatly.
 
-> Q: Will this break my game?
-
-A: Play it safe. All new topics have undergone moderate testing, and to accomodate my dumbassery in coding, events do not change affection and I've tried not to rely on important code.
-This being said, with the amount of code involved, this may potentially rank as one of the more involved submods that adds content to MAS, so please keep this in mind.
-In either case, there's never harm in making backups of your current game, and I encourage you to do because Monika does ask nicely, and to do so before adding any submod to be extra safe.
-
 > Q: Is all the content unlockable from the start?
 
 A: No. It's been partially designed to encourage topics/questions unlocking after you've already discussed certain topics/questions, topics at this time are only unlocked once Monika is comfortable enough to open up to you more to mirror the progression the original mod has; any future updates will most likely have contributions in this nature.
@@ -172,3 +166,14 @@ A: Considering the former: In principle, yes. For the latter, if you have any co
 
 This project was the result of writing as a hobby; I mostly learned how to make this mod by reverse-engineering current MAS work and documentation, Ren'py questions on Lemma Soft Forums, Stackoverflow, and the MAS community. 
 There's nobody to specifically thank (in part because I've forgotten where exactly I've dug up some code, for instance the weighted choices code which I remember from being Lemma Soft, but I'm not 100% how original it is.)
+
+**Will this break my game?**
+
+In short: probably not, but it's good MAS practise to make backups, or to even use dev installs. Monika does ask nicely for you to make backups!
+
+The longer story:
+
+- No affection changes means this submod shouldn't screw up affection
+- Mostly no reliance on important event code (aside from reference checks to see if a important event has triggered)
+- Releases are tested personally months ahead of release, and often are tested ahead of time through volunteers as well
+- Because it's pretty much all dialogue, it should survive any changes made to MAS unless MAS itself makes large changes to how it handles it's base topic codes
