@@ -106,7 +106,7 @@ _**Reacts:**_
 * Friday Night Funkin (Friday Night Funkin, Friday Night Funkin', Doki Doki Takeover!)
 * Halo (Halo Infinite, Halo 2, Halo 3, Halo 4, Halo 5: Guardians)
 
-## FAQ
+# FAQ
 
 > Q: Just to be clear, I'm a disembodied strawman for you to ask and answer your own questions, right?
 
