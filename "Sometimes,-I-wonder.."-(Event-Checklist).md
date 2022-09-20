@@ -35,28 +35,28 @@ _**Topics**_
 * Neologism
 * She sang a song (discussing Your Reality)
 
-
+These events (excluding the preceding topics that unlock them) are meant to be repeated
 * Distracted
 * Catch her Distracted? [Unlocked after Distracted] [Ask] [Aff. Trigger = Happy]
-*  - 25% Success w/ 7 different outcomes (equal probability)
-*  - 6 excuses to make up for a scatter-brained Monika
+  - 25% Success w/ 7 different outcomes (equal probability)
+  - 6 excuses to make up for a scatter-brained Monika
 * Jii~ [Unlocked after discussing Vanilla. player's face topic] [Aff. Trigger = Affectionate]
 * Steal a glance [Unlocked after Jii~] [Ask] [Aff. Trigger = Affectionate]
-*  - 20 different outcomes (equal probability)
+  - 20 different outcomes (equal probability)
 * Surprise her? [Unlocked after Steal a glance] [Ask] [Aff. Trigger = Affectionate]
-*  - 3 outcomes (85% Failure, 14% Success, 1% Bold Success.)
-*  - Special added dialogue for doing both sucessful actions so in first 3 minutes of the game booting up
+  - 3 outcomes (85% Failure, 14% Success, 1% Bold Success.)
+  - Special added dialogue for doing both sucessful actions so in first 3 minutes of the game booting up
 * Innocent request 
 * Can you let me know what time it is? [Unlocked after Innocent Request] [Aff. Trigger = Enamored]
-*  - 6 outcomes (25%, 20%, 20%, 15%, 10%, 10%)
-*  - extra dialogue given at 5th time viewing topic
-*  - Special added dialogue for doing this within 3 minutes of booting up the game
+  - 6 outcomes (25%, 20%, 20%, 15%, 10%, 10%)
+  - extra dialogue given at 5th time viewing topic
+  - Special added dialogue for doing this within 3 minutes of booting up the game
 * Meet Cute [Aff. Trigger = Enamored]
 * Flirt (badly) [Unlocked after Meet Cute] [Aff. Trigger = Enamored]
-*  - 9 randomized reactions, 8 randomized terrible pick-up lines, i'm so sorry (all equal probability) 
-*  - also like.. 4 randomized laughs, because why not
-*  - extra dialogue given at 5th time viewing topic
-*  - Special added dialogue for doing this within 3 minutes of booting up the game
+  - 9 randomized reactions, 8 randomized terrible pick-up lines, i'm so sorry (all equal probability) 
+  - also like.. 4 randomized laughs, because why not
+  - extra dialogue given at 5th time viewing topic
+  - Special added dialogue for doing this within 3 minutes of booting up the game
 
 _**Farewells:**_
 
