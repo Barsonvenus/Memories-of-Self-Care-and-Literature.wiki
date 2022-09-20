@@ -19,6 +19,6 @@ The MAS discord is always a good place to ask for advice as well:
 **The longer story:**
 
 - No affection changes at all means this submod shouldn't screw up affection
-- Mostly no reliance on important event code (aside from reference checks to see if a important event has triggered)
+- Mostly no reliance on important event code ie no kissing (aside from reference checks to see if a important event has triggered)
 - Releases are tested personally months ahead of release, and often are tested ahead of time through volunteers as well
 - Because it's pretty much all dialogue, I think it should survive any changes made to MAS unless MAS itself makes large changes to how it handles basic topics
