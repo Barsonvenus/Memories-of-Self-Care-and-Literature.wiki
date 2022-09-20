@@ -1,4 +1,4 @@
-**In short: **
+**In short:**
 
 I've tried my best to make sure it's a simple mod where the bulk lies in its actual writing and not the code, but it's good MAS practice to make backups, or to even consider dev installs if you are more involved with creating or testing submods (if you don't do either, backups alone may be fine; use your own judgement.)
 
