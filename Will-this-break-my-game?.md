@@ -2,7 +2,9 @@ In short: probably not, but it's good MAS practice to make backups, or to even c
 
 Monika does ask nicely for you to make backups, after all!
 
-The MAS wiki can tell you how to [make backups](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#i-want-to-back-up-my-persistent) and [change your saves so they're accessible from the 'game' folder itself](https://github.com/Monika-After-Story/MonikaModDev/wiki/Contributing-Guidelines#bug-fixes-and-new-software-features)
+The MAS wiki can tell you how to [make backups](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#i-want-to-back-up-my-persistent) and [change your saves so they're accessible from the 'game' folder itself](https://github.com/Monika-After-Story/MonikaModDev/wiki/Contributing-Guidelines#bug-fixes-and-new-software-features). 
+
+The MAS discord is always a good place to ask for advice as well!
 
 The longer story:
 
