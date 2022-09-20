@@ -8,7 +8,7 @@ The MAS wiki can tell you how to [make backups](https://github.com/Monika-After-
 
 The MAS discord is always a good place to ask for advice as well:
 
-https://discord.gg/monika-after-story
+[![Discord](https://discordapp.com/api/guilds/372766620977725441/widget.png?style=banner1)](https://discord.gg/monika-after-story)
 
 **The longer story:**
 
