@@ -20,6 +20,9 @@ The MAS discord is always a good place to ask for advice as well:
 
 - No affection changes at all means this submod shouldn't screw up affection
 - Mostly no reliance on important event code e.g no kissing (aside from reference checks to see if a important event has triggered)
+- No MAS events are edited 
 - Releases are tested personally months ahead of release, and often are tested ahead of time through volunteers as well
-- Persistents and topics are distinctly labelled, with topics having their own prefixes; compatibility with other submods is 100% so far
+- Persistents and topics are distinctly labelled, with topics having their own prefixes; compatibility with other submods is 100% this way
 - Because it's pretty much all dialogue, I think it should survive any changes made to MAS unless MAS itself makes large changes to how it handles basic topics
+
+
