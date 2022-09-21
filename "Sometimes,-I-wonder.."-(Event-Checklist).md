@@ -74,8 +74,9 @@ _**Farewells:**_
 * Solo Bye "I love you. I know" [Monika ver] [Aff. Trigger = Happy]
 * Solo Bye "I love you. I know" [Player ver] [Unlocked after seeing Solo Bye Monika Ver] [Aff. Trigger = Happy]
 * Let's try modifying your code [Goodbye menu] 
-*  - Monika will give a different farewell if you choose this option in a time window of 15 minutes after opening the game
-*  - If you re-open the game and exit using this again within another 15 minutes, Monika will also notice that and give you a different farewell!
+ - Monika will give a different farewell if you choose this option in a time window of 15 minutes after opening the game
+ - If you re-open the game and exit using this again within another 15 minutes, Monika will also notice that and give you a different farewell!
+ - This does not actually change any code, FYI
 
 _**Intros:**_
 
