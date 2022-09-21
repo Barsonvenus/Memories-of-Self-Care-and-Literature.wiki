@@ -2,6 +2,7 @@
 
 this mod is mostly writing, not coding. but you should take precautions anyway.
 
+quick edit: as of 0.12.11 which funny enough came out on the same day, I haven't heard any instances yet of SCL throwing errors. Horray!
 
 ***
 
