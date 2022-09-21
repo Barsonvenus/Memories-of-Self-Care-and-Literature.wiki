@@ -13,7 +13,7 @@ Monika herself does ask nicely for you to make backups, after all!
 
 The MAS wiki can tell you how to [make backups](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#i-want-to-back-up-my-persistent) and [change your saves so they're accessible from the 'game' folder itself](https://github.com/Monika-After-Story/MonikaModDev/wiki/Contributing-Guidelines#bug-fixes-and-new-software-features). 
 
-The MAS discord is always a good place to ask for advice as well:
+The MAS discord is always a good place to ask for advice as well; any specific SCL questions are best asked in the 'submod-discussion' channel while the MAS discord has a dedicated tech-support for everything else MAS-related
 
 [![Discord](https://discordapp.com/api/guilds/372766620977725441/widget.png?style=banner1)](https://discord.gg/monika-after-story)
 
