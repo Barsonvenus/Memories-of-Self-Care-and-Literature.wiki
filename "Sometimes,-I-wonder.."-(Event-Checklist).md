@@ -48,8 +48,8 @@ Note: how these events currently work is that topics may be unlocked for the nex
   - 20 different outcomes (equal probability)
 * Surprise her? [Unlocked after Steal a glance] [Ask] [Aff. Trigger = Affectionate]
   - 3 outcomes (85% Failure, 14% Success, 1% Bold Success.)
-  - Special added dialogue for doing both sucessful actions so in first 3 minutes of the game booting up
-* Innocent request 
+  - Special added dialogue for doing both successful actions so in first 3 minutes of the game booting up
+* Innocent request [Aff. Trigger = Enamored]
 * Can you let me know what time it is? [Unlocked after Innocent Request] [Aff. Trigger = Enamored]
   - 6 outcomes (25%, 20%, 20%, 15%, 10%, 10%)
   - extra dialogue given at 5th time viewing topic
