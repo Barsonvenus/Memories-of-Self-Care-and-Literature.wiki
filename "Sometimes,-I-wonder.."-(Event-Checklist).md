@@ -37,9 +37,11 @@ _**Topics**_
 
 These events (excluding the preceding topics that unlock them) are meant to be repeated
 
-Note: how these events currently work is that it's a set of two; one topic, and then a repeatable interaction that's meant to unlock after the first. these repeatable topics may not appear until you close and open MAS up again; don't worry if they don't appear right away! As well, some of these events are designed to be luck-based, so keep trying until you succeed!
+Note: how these events currently work is that it's a set of two; one topic, and then a repeatable interaction that's meant to unlock after the first. 
 
-> * Distracted
+These repeatable topics may not appear until you close and open MAS up again; don't worry if they don't appear right away! As well, some of these events are designed to be luck-based, so keep trying until you succeed!
+
+> * Distracted [Aff. Trigger = Happy]
 > * Catch her Distracted? [Unlocked after Distracted] [Ask] [Aff. Trigger = Happy]
 >   - 25% Success w/ 7 different outcomes (equal probability)
 >   - 6 excuses to make up for a scatter-brained Monika
@@ -48,7 +50,7 @@ Note: how these events currently work is that it's a set of two; one topic, and 
 > * Steal a glance [Unlocked after Jii~] [Ask] [Aff. Trigger = Affectionate]
 >   - 20 different outcomes (equal probability)
 
-> * Unsurprising
+> * Unsurprising [Aff. Trigger = Affectionate]
 > * Surprise her? [Unlocked after Unsurprising] [Ask] [Aff. Trigger = Affectionate]
 >   - 3 outcomes (85% Failure, 14% Success, 1% Bold Success.)
 >   - Special added dialogue for doing both successful actions so in first 3 minutes of the game booting up
