@@ -25,5 +25,6 @@ The MAS discord is always a good place to ask for advice as well; any specific S
 - Releases are tested personally months ahead of release, and often are tested ahead of time through volunteers as well
 - Persistents and topics are distinctly labelled, with topics having their own prefixes
 - Because it's pretty much all dialogue, I think it should survive any changes made to MAS unless MAS itself makes large changes to how it handles basic topics
+- This mod should not screw up anything by removing it whenever you want (if you've used the mod for a while and choose to uninstall, your save may have info from this mod but nothing that should make it unplayable after)
 - This submod was developed with the 0.12.8 version so it'd be safe to assume this version and higher is the baseline version for installations unless specifically noted
 
