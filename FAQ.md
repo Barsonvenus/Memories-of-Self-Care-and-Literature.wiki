@@ -22,7 +22,7 @@ Right now, the progression tiers for events with random variables and are meant 
 
 * Happy: Catch her distracted, Yell w/ Monika (Already coded, TBA)
 * Affectionate: Surprise, Sneak A Peek
-* Enamored: Flirt (Badly,) (Already coded, TBA) Ask Time (Already coded, TBA)
+* Enamored: Flirt (Badly,) Ask Time
 * Love: Roleplay (No, not like.. not like that) (TBA) ????? ???????? ??????? (This is the absolute peak of this mod, imo) (TBA)
 
 These events also have multiple timers (some have changed dialogue depending if you do it immediately upon opening the game, or have cooldown periods between each attempt.)
