@@ -98,8 +98,8 @@ _**Moods (I feel like..):**_
 
 * I don't really know how to describe it.
 * Like time's a little screwed up.
-*  - Like time's too fast
-*  - Like time's too slow
+  - Like time's too fast
+  - Like time's too slow
 * Oddly 'neutral.'
 * Pensive.
 * Philosophical.
