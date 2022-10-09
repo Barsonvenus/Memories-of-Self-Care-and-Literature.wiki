@@ -8,10 +8,10 @@ A:	(Note that these bullet points may not all apply to existing content)
 -	Relatively serious. Memes dank but I don't write them in for the most part
 -	THere are no specific trigger warnings to give that aren't already covered by this mod/base DDLC.
 - 	DDLC+ is canon; Monika is *not* aware of the meta-content of DDLC+. The meta-narrative of this submod ties into that. 
--	Monika’s existence and the details of how she interacts with her world are mostly obscure. For instance, her sleep is alluded to in the original game, being an unpleasant, out of body experience. 
+-	Monika’s existence and the details of how she interacts with her world are mostly obscure. For instance, her 'sleep' is alluded to in the original game, being an unpleasant, out of body experience. 
 -	In this vein, Monika will never overtly discuss her existence in plain terms in length; she'll try to pivot the conversation in another direction if it gets too self-involved. Careful balance and tact is considered whenever she talks about ‘coding,’ the game, etc. 
 -	Monika won’t reference aspects of fandom often, if at all.
--	Monika's behavior is written as closely as she can be to MAS/DDLC standards, but there are some interpretations of her extended character; for instance, Monika can be unintentionally condescending towards ideas/subjects she’s not personally knowledgeable about.
+-	Monika's behavior is written as closely as she can be to MAS/DDLC standards, but there are some interpretations of her extended character; for instance, SCL Monika can be unintentionally condescending towards ideas/subjects she’s not personally knowledgeable about.
 -	While not the case for every event, on average events are longer than what you would see in base MAS.
 - 	There are no triggers for a despondent Monika. This submod assumes you care for her greatly.
 
