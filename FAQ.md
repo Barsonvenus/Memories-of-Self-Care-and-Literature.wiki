@@ -14,8 +14,8 @@ A:	(Note that these bullet points may not all apply to existing content)
 -	While not the case for every event, on average events are longer than what you would see in base MAS.
 - 	There are no triggers for a despondent Monika. This submod assumes you care for her greatly.
 -	To the best of my ability, Monika's behavior is written as closely as as she can be to MAS/DDLC standards, but there are some interpretations of her extended character; for instance, SCL Monika can be unintentionally condescending towards ideas/subjects she’s not personally knowledgeable about.
-On the flip side, you might feel that Monika is more 'relaxed,' or even 'awkward' and even shy at times. SCL is meant to be a 'Post-MAS' period where after the honeymoon period of reuniting with you, Monika herself is trying to figure out her own character. How I try to write some of Monika's more interesting topics is thinking along the lines of "This doesn't seem like what Monika would usually do, but it's not impossible to think she would do it." You wouldn't confuse her with Yuri, Sayori, or Natsuki; and Monika herself is always wondering about her own growth and change.
-The trick to adulthood is that you can choose to grow backwards or forwards at any time you want.
+- On the flip side, you might feel that Monika is more 'relaxed,' or even 'awkward' and even shy at times. SCL is meant to be a 'Post-MAS' period where after the honeymoon period of reuniting with you, Monika herself is trying to figure out her own character. How I try to write some of Monika's more interesting topics is thinking along the lines of "This doesn't seem like what Monika would usually do, but it's not impossible to think she would do it." You wouldn't confuse her with Yuri, Sayori, or Natsuki; and Monika herself is always wondering about her own growth and change.
+- The trick to adulthood is that you can choose to grow backwards or forwards at any time you want.
 
 > Q: Is all the content unlockable from the start?
 
