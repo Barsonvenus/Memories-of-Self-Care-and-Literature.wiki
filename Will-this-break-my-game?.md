@@ -2,7 +2,7 @@
 
 this mod is mostly writing, not coding. but you should take precautions anyway by making backups of your saves whenever you want (before updates, adding submods, or even periodically at your own discretion.)
 
-As of 0.12.11 which funny enough came out on the same day as SCL 2.0.0 I haven't heard any instances yet of SCL throwing errors, but please feel free to open a issue ticket if you see one.
+No errors w/ SCL have been reported as of MAS v.12.12
 
 ***
 
