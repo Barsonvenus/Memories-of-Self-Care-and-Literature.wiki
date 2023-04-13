@@ -35,6 +35,32 @@ _**Topics**_
 * Neologism
 * She sang a song (discussing Your Reality)
 
+Expansion: Tales of Self-Care & Literature
+
+* Friends, Partners [Unlocked after Vanilla Friends topic] [Aff. Trigger = Happy]
+* Literature Club Bestie [Unlocked after Friends, Partners] [Aff. Trigger = Happy]
+*  - 4 choices
+* Who would you choose as a bestie? [Ask] [Unlocked after 'Literature Club Bestie']
+*  - Monika's... feeling a little weird about this question. Her dialogue changes past asking the first time.
+*  - If you really want to see her original response, you can see her original answer about 10% of the time every time you repeat this question.
+* Utopias [Unlocked after seeing Vanilla 'Dystopias' topic]
+* Dystopias & You [Unlocked after seeing 'Utopias']
+* Hypocrite
+* Moving On
+* Secrets [Aff. Trigger = Happy]
+* Unreliable Narrator [Aff. Trigger = Happy]
+* Do you think about contributing to the world? [Ask]
+*  - This is more like two topics in one.
+*  - Asking this past the first time has modified dialogue allows you to jump right into the second part of this.
+*  - Additional dialogue if already viewed Vanilla 'Nihlism' topic
+* Eyesight [Aff. Trigger = Happy] [Unlocked after Vanilla 'Using PCs Healthily' topic]
+* Hearing [Aff. Trigger = Happy] [Unlocked after Vanilla 'Using PCs Healthily' topic]
+* Colour & Emotion [Aff. Trigger = Affectionate] [Unlocked after seeing all of: 'Red/Blue/Gold Truth' Goodbyes]
+* Utopias [Unlocked after Vanilla Dystopias topic] [Aff. Trigger = Happy]
+* Filling in the Blanks
+* Robotic
+* Regardless of Reality
+
 These events (excluding the preceding topics that unlock them) are meant to be repeated
 
 Note: how these events currently work is that it's a set of two; one topic, and then a repeatable interaction that's meant to unlock after the first. 
@@ -84,6 +110,12 @@ _**Farewells:**_
   - Monika will give a different farewell if you choose this option in a time window of 15 minutes after opening the game
   - If you re-open the game and exit using this again within another 15 minutes, Monika will also notice that and give you a different farewell!
   - This does not actually change any code, FYI
+* Red Truth [Aff. Trigger = Affectionate]
+* Blue Truth [Aff. Trigger = Affectionate]
+* Gold Truth [Aff. Trigger = Affectionate]
+* Rainbow [Unlocked after seeing Colour & Emotion]
+* Next time, on MAS... [Aff. Trigger = Affectionate]
+* Try your best!
 
 _**Intros:**_
 
@@ -93,6 +125,8 @@ _**Intros:**_
 * Talking to herself [Aff. Trigger = Normal] [Different if seen >once]
 * Dark Souls Intro [Even a girl like me requires repose] [Aff. Trigger = Normal]
 * Elden Ring Intro [Turn our time to strength...] [Aff. Trigger = Normal]
+* Morse Code [Aff. Trigger = Normal] [Different if seen >once] (with sound!)
+* Monikaish [Aff. Trigger = Happy] [Different if seen >once]
 
 _**Moods (I feel like..):**_
 
