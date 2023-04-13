@@ -3,6 +3,7 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 _**Topics**_
 (Events are random by default unless specifically cited otherwise)
 
+* SCL Intro
 * Monika?
 * Misantropy 
 * Change
