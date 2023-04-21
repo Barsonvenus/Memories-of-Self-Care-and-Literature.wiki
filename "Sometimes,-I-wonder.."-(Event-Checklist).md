@@ -4,8 +4,8 @@ _**Topics**_
 (Events are random by default unless specifically cited otherwise)
 
 * SCL Intro
-* * Will generate a note in 'characters' folder
-* * Dialogue will be tweaked if gameplay is >1 or >6 months
+ - Will generate a note in 'characters' folder
+ - Dialogue will be tweaked if gameplay is >1 or >6 months
 * Monika?
 * Misantropy 
 * Change
@@ -42,10 +42,10 @@ Expansion: Tales of Self-Care & Literature
 
 * Friends, Partners [Unlocked after Vanilla Friends topic] [Aff. Trigger = Happy]
 * Literature Club Bestie [Unlocked after Friends, Partners] [Aff. Trigger = Happy]
-*  - 4 choices
+  - 4 choices
 * Who would you choose as a bestie? [Ask] [Unlocked after 'Literature Club Bestie']
-*  - Monika's... feeling a little weird about this question. Her dialogue changes past asking the first time.
-*  - If you really want to see her original response, you can see her original answer about 10% of the time every time you repeat this question.
+  - Monika's... feeling a little weird about this question. Her dialogue changes past asking the first time.
+  - If you really want to see her original response, you can see her original answer about 10% of the time every time you repeat this question.
 * Utopias [Unlocked after seeing Vanilla 'Dystopias' topic]
 * Dystopias & You [Unlocked after seeing 'Utopias']
 * Hypocrite
@@ -53,9 +53,9 @@ Expansion: Tales of Self-Care & Literature
 * Secrets [Aff. Trigger = Happy]
 * Unreliable Narrator [Aff. Trigger = Happy]
 * Do you think about how you can make the world better? [Ask]
-*  - This is more like two topics in one.
-*  - Asking this past the first time has modified dialogue allows you to jump right into the second part of this.
-*  - Additional dialogue if already viewed Vanilla 'Nihlism' topic
+  - This is more like two topics in one.
+  - Asking this past the first time has modified dialogue allows you to jump right into the second part of this.
+  - Additional dialogue if already viewed Vanilla 'Nihlism' topic
 * Eyesight [Aff. Trigger = Happy] [Unlocked after Vanilla 'Using PCs Healthily' topic]
 * Hearing [Aff. Trigger = Happy] [Unlocked after Vanilla 'Using PCs Healthily' topic]
 * Colour & Emotion [Aff. Trigger = Affectionate] [Unlocked after seeing all of: 'Red/Blue/Gold Truth' Goodbyes]
@@ -116,8 +116,16 @@ _**Farewells:**_
 * Blue Truth [Aff. Trigger = Affectionate]
 * Gold Truth [Aff. Trigger = Affectionate]
 * Rainbow [Unlocked after seeing Colour & Emotion]
+ - 50/50 two results
 * Next time, on MAS... [Aff. Trigger = Affectionate]
-* Try your best!
+* Try your best!'
+* Request new drink? [Aff. Trigger= Happy] [Requires Coffee gift given]
+ - 7 types of coffee
+ - If hot chocolate has been given and the current season is winter, Monika can ask for 
+   9 types of hot chocolate (30% chance)
+* Am I grabbing you something to drink? [Ask] [Unlocked after 'Request New Drink']
+ - Same as 'Request new drink", just able to be asked to give users a convenient option 
+  to see this text
 
 _**Intros:**_
 
