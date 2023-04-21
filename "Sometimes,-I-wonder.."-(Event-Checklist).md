@@ -52,7 +52,7 @@ Expansion: Tales of Self-Care & Literature
 * Moving On
 * Secrets [Aff. Trigger = Happy]
 * Unreliable Narrator [Aff. Trigger = Happy]
-* Do you think about Do you think about how you can make the world better? [Ask]
+* Do you think about how you can make the world better? [Ask]
 *  - This is more like two topics in one.
 *  - Asking this past the first time has modified dialogue allows you to jump right into the second part of this.
 *  - Additional dialogue if already viewed Vanilla 'Nihlism' topic
