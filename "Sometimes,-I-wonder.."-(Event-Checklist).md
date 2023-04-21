@@ -4,6 +4,8 @@ _**Topics**_
 (Events are random by default unless specifically cited otherwise)
 
 * SCL Intro
+* * Will generate a note in 'characters' folder
+* * Dialogue will be tweaked if gameplay is >1 or >6 months
 * Monika?
 * Misantropy 
 * Change
