@@ -118,7 +118,7 @@ _**Farewells:**_
 * Rainbow [Unlocked after seeing Colour & Emotion]
   * 50/50 between two results
 * Next time, on MAS... [Aff. Trigger = Affectionate]
-* Try your best!'
+* Try your best!
 * Request new drink? [Aff. Trigger= Happy] [Requires Coffee gift given]
   * 7 types of coffee
   * If hot chocolate has been given and the current season is winter, Monika can ask for 9 types of hot chocolate (30% chance when this farewell is seen)
