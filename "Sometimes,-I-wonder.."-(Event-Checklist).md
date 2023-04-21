@@ -4,8 +4,8 @@ _**Topics**_
 (Events are random by default unless specifically cited otherwise)
 
 * SCL Intro
- - Will generate a note in 'characters' folder
- - Dialogue will be tweaked if gameplay is >1 or >6 months
+  * Will generate a note in 'characters' folder
+  * Dialogue will be tweaked if gameplay is >1 or >6 months
 * Monika?
 * Misantropy 
 * Change
@@ -116,15 +116,14 @@ _**Farewells:**_
 * Blue Truth [Aff. Trigger = Affectionate]
 * Gold Truth [Aff. Trigger = Affectionate]
 * Rainbow [Unlocked after seeing Colour & Emotion]
-  * 50/50 two results
+  * 50/50 between two results
 * Next time, on MAS... [Aff. Trigger = Affectionate]
 * Try your best!'
 * Request new drink? [Aff. Trigger= Happy] [Requires Coffee gift given]
   * 7 types of coffee
-  * If hot chocolate has been given and the current season is winter, Monika can ask for 9 types of hot chocolate (30% chance)
+  * If hot chocolate has been given and the current season is winter, Monika can ask for 9 types of hot chocolate (30% chance when this farewell is seen)
 * Am I grabbing you something to drink? [Ask] [Unlocked after 'Request New Drink']
-  * Same as 'Request new drink", just able to be asked to give users a convenient option 
-  * to see this text
+  * Same as 'Request new drink", just able to be asked to give users a convenient option to see this text
 
 _**Intros:**_
 
