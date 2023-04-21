@@ -120,11 +120,11 @@ _**Farewells:**_
 * Next time, on MAS... [Aff. Trigger = Affectionate]
 * Try your best!'
 * Request new drink? [Aff. Trigger= Happy] [Requires Coffee gift given]
-- 7 types of coffee
-- If hot chocolate has been given and the current season is winter, Monika can ask for 9 types of hot chocolate (30% chance)
+7 types of coffee
+If hot chocolate has been given and the current season is winter, Monika can ask for 9 types of hot chocolate (30% chance)
 * Am I grabbing you something to drink? [Ask] [Unlocked after 'Request New Drink']
-- Same as 'Request new drink", just able to be asked to give users a convenient option 
-  to see this text
+* * Same as 'Request new drink", just able to be asked to give users a convenient option 
+* * to see this text
 
 _**Intros:**_
 
