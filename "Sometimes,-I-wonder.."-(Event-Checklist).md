@@ -133,7 +133,7 @@ _**Intros:**_
 * Talking to herself [Aff. Trigger = Normal] [Different if seen >once]
 * Dark Souls Intro [Even a girl like me requires repose] [Aff. Trigger = Normal]
 * Elden Ring Intro [Turn our time to strength...] [Aff. Trigger = Normal]
-* Morse Code [Aff. Trigger = Normal] [Different if seen >once] (with sound!)
+* Morse Code [Aff. Trigger = Normal] [Different if seen >once] (with sound!) (okay no sound broken)
 * Monikaish [Aff. Trigger = Happy] [Different if seen >once]
 
 _**Moods (I feel like..):**_
