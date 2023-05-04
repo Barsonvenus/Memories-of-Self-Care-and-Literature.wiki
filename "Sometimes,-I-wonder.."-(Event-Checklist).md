@@ -63,38 +63,42 @@ Expansion: Tales of Self-Care & Literature
 * Filling in the Blanks
 * Robotic
 
+Expansion: Recollect Self-Care & Literature
+
+**Special Repeatable Events**
+
 These events (excluding the preceding topics that unlock them) are meant to be repeated
 
 Note: how these events currently work is that it's a set of two; one topic, and then a repeatable interaction that's meant to unlock after the first. 
 
 These repeatable topics may not appear until you close and open MAS up again; don't worry if they don't appear right away! As well, some of these events are designed to be luck-based, so keep trying until you succeed!
 
-> * Distracted [Aff. Trigger = Happy]
-> * Catch her Distracted? [Unlocked after Distracted] [Ask] [Aff. Trigger = Happy]
->   - 25% Success w/ 7 different outcomes (equal probability)
->   - 6 excuses to make up for a scatter-brained Monika
+* Distracted [Aff. Trigger = Happy]
+* Catch her Distracted? [Unlocked after Distracted] [Ask] [Aff. Trigger = Happy]
+ - 25% Success w/ 7 different outcomes (equal probability)
+ - 6 excuses to make up for a scatter-brained Monika
 
-> * Jii~ [Unlocked after discussing Vanilla. player's face topic] [Aff. Trigger = Affectionate]
-> * Steal a glance [Unlocked after Jii~] [Ask] [Aff. Trigger = Affectionate]
->   - 20 different outcomes (equal probability)
+* Jii~ [Unlocked after discussing Vanilla. player's face topic] [Aff. Trigger = Affectionate]
+* Steal a glance [Unlocked after Jii~] [Ask] [Aff. Trigger = Affectionate]
+ - 20 different outcomes (equal probability)
 
-> * Unsurprising [Aff. Trigger = Affectionate]
-> * Surprise her? [Unlocked after Unsurprising] [Ask] [Aff. Trigger = Affectionate]
->   - 3 outcomes (85% Failure, 14% Success, 1% Bold Success.)
->   - Special added dialogue for doing both successful actions so in first 3 minutes of the game booting up
+* Unsurprising [Aff. Trigger = Affectionate]
+* Surprise her? [Unlocked after Unsurprising] [Ask] [Aff. Trigger = Affectionate]
+ - 3 outcomes (85% Failure, 14% Success, 1% Bold Success.)
+ - Special added dialogue for doing both successful actions so in first 3 minutes of the game booting up
 
-> * Innocent request [Aff. Trigger = Enamored]
-> * Can you let me know what time it is? [Unlocked after Innocent Request] [Aff. Trigger = Enamored]
->   - 6 outcomes (25%, 20%, 20%, 15%, 10%, 10%)
->   - extra dialogue given at 5th time viewing topic
->   - Special added dialogue for doing this within 3 minutes of booting up the game
+* Innocent request [Aff. Trigger = Enamored]
+* Can you let me know what time it is? [Unlocked after Innocent Request] [Aff. Trigger = Enamored]
+ - 6 outcomes (25%, 20%, 20%, 15%, 10%, 10%)
+ - extra dialogue given at 5th time viewing topic
+ - Special added dialogue for doing this within 3 minutes of booting up the game
 
-> * Meet Cute [Aff. Trigger = Enamored]
-> * Flirt (badly) [Unlocked after Meet Cute] [Aff. Trigger = Enamored]
->   - 9 randomized reactions, 8 randomized terrible pick-up lines, i'm so sorry (all equal probability) 
->   - also like.. 4 randomized laughs, because why not
->   - extra dialogue given at 5th time viewing topic
->   - Special added dialogue for doing this within 3 minutes of booting up the game
+* Meet Cute [Aff. Trigger = Enamored]
+* Flirt (badly) [Unlocked after Meet Cute] [Aff. Trigger = Enamored]
+ - 9 randomized reactions, 8 randomized terrible pick-up lines, i'm so sorry (all equal probability)
+ - also like.. 4 randomized laughs, because why not
+ - extra dialogue given at 5th time viewing topic
+ - Special added dialogue for doing this within 3 minutes of booting up the 
 
 _**Farewells:**_
 
