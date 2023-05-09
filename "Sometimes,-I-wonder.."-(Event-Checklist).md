@@ -66,6 +66,12 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 ### Expansion: Recollect Self-Care & Literature
 
 * Almighty [Unlocked after Vanilla God topic]
+* Difference [Aff. Trigger = Affectionate]
+* The Silent Treatment [Aff. Trigger = Affectionate]
+* Do you think you'll be recognized in my world? [Ask] 
+* Last Name [Aff. Trigger = Affectionate]
+* Two Truths and a Lie [Aff. Trigger = Happy]
+* Recondite
 
 ## _**Special Repeatable Events**_
 
@@ -100,7 +106,13 @@ These repeatable topics may not appear until you close and open MAS up again; do
  - 9 randomized reactions, 8 randomized terrible pick-up lines, i'm so sorry (all equal probability)
  - also like.. 4 randomized laughs, because why not
  - extra dialogue given at 5th time viewing topic
- - Special added dialogue for doing this within 3 minutes of booting up the 
+ - Special added dialogue for doing this within 3 minutes of booting up the game
+
+* Echo [Aff. Trigger = Happy] (Not implemented) 
+* Shout w/ Monika [Unlocked after Echo] (Not implemented) 
+ - 8 different strong statements for Monika to yell into the void!
+ - Special added dialogue for doing this within 3 minutes of booting up the game
+ - Cooldown of 5 minutes
 
 ## _**Farewells:**_
 
