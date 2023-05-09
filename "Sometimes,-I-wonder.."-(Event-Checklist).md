@@ -76,7 +76,7 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 * Two Truths and a Lie [Aff. Trigger = Happy]
   - Hmmmmmm
   - Take Monika at face value, okay?
-* Recondite
+* Recondite [Aff Trigger = Happy]
   - Hmmmmmmmmmmmmmmmm
   - Respect Monika's wishes, okay?
 * Do you think you can live a technology-free life? [Ask] [Unlocked after Vanilla Monika's Body topic]
