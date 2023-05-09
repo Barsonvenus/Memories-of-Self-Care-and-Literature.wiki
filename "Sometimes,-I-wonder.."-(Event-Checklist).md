@@ -75,7 +75,7 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 * Last Name [Aff. Trigger = Affectionate]
 * Two Truths and a Lie [Aff. Trigger = Happy]
   - Hmmmmmm
- - Take Monika at face value, okay?
+  - Take Monika at face value, okay?
 * Recondite
   - Hmmmmmmmmmmmmmmmm
   - Respect Monika's wishes, okay?
