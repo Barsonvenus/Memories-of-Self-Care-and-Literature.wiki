@@ -86,6 +86,13 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 * Everyone's Instruments [Unlocked after DDLC's Soundtrack topic]
 * Bonus Tracks [Unlocked after DDLC's Soundtrack topic]
 
+###TBA: Hopes of Self-Care & Literature
+###TBA: Refine Self-Care & Literature
+###TBA: Endure Self-Care & Literature
+###TBA: Improve Self-Care & Literature
+###TBA: Your Memories of Self-Care & Literature
+###TBA: Her Memories of Self-Care & Literature
+
 ## _**Special Repeatable Events**_
 
 These events (excluding the preceding topics that unlock them) are meant to be repeated
