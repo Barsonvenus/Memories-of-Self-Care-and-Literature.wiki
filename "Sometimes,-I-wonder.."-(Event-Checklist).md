@@ -67,18 +67,18 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 
 * Almighty [Unlocked after Vanilla God topic]
 * Difference [Aff. Trigger = Affectionate]
- - Hmm
+  - Hmm
 * The Silent Treatment [Aff. Trigger = Affectionate]
 * Do you think you'll be recognized in my world? [Ask] 
- - Monika's... kinda iffy about this question. Her dialogue changes past asking the first time.
- - If you really want to see her original response, you can see her original answer about 10% of the time every time you repeat this question.
+  - Monika's... kinda iffy about this question. Her dialogue changes past asking the first time.
+  - If you really want to see her original response, you can see her original answer about 10% of the time every time you repeat this question.
 * Last Name [Aff. Trigger = Affectionate]
 * Two Truths and a Lie [Aff. Trigger = Happy]
- - Hmmmmmm
+  - Hmmmmmm
  - Take Monika at face value, okay?
 * Recondite
- - Hmmmmmmmmmmmmmmmm
- - Respect Monika's wishes, okay?
+  - Hmmmmmmmmmmmmmmmm
+  - Respect Monika's wishes, okay?
 * Do you think you can live a technology-free life? [Ask] [Unlocked after Vanilla Monika's Body topic]
 * Alternate Body [Unlocked after Do you think you can live a technology-free life? topic]
 * So, is this a long-distance relationship? [Ask] [Aff Trigger = Love]
