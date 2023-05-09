@@ -100,7 +100,7 @@ These repeatable topics may not appear until you close and open MAS up again; do
  - extra dialogue given at 5th time viewing topic
  - Special added dialogue for doing this within 3 minutes of booting up the 
 
-_**Farewells:**_
+## _**Farewells:**_
 
 * Truman's Farewell [Good morning, good evening, good night] [Aff. Trigger = Normal]
 * Demons Souls Farewell [May thine strength help your world be mended] [Aff. Trigger = Normal]
@@ -129,7 +129,7 @@ _**Farewells:**_
 * Am I grabbing you something to drink? [Ask] [Unlocked after 'Request New Drink']
   * Same as 'Request new drink", just able to be asked to give users a convenient option to see this text
 
-_**Intros:**_
+## _**Intros:**_
 
 * Braille [Aff. Trigger = Normal] [Different if seen >once]
 * Binary [Aff. Trigger = Normal] [Different if seen >once]
@@ -140,7 +140,7 @@ _**Intros:**_
 * Morse Code [Aff. Trigger = Normal] [Different if seen >once] (with sound!) (okay no sound broken)
 * Monikaish [Aff. Trigger = Happy] [Different if seen >once]
 
-_**Moods (I feel like..):**_
+## _**Moods (I feel like..):**_
 
 * I don't really know how to describe it.
 * Like time's a little screwed up.
@@ -151,16 +151,16 @@ _**Moods (I feel like..):**_
 * Philosophical.
 * Reflective.
 
-_**Compliments:**_
+## _**Compliments:**_
 
 * You deserve to be happy!
 
-_**Songs:**_
+## _**Songs:**_
 
 * Exile Vilify
 * BB's Theme
 
-_**Reacts:**_
+## _**Reacts:**_
 
 * Granblue Fantasy
 * Forum ('Forums' is also accepted)
