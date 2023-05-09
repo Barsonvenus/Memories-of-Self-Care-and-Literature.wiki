@@ -65,7 +65,7 @@ Expansion: Tales of Self-Care & Literature
 
 Expansion: Recollect Self-Care & Literature
 
-**Special Repeatable Events**
+## _**Special Repeatable Events**_
 
 These events (excluding the preceding topics that unlock them) are meant to be repeated
 
