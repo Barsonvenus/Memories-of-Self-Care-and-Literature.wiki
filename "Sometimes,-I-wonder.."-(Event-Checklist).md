@@ -38,7 +38,7 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 * Neologism
 * She sang a song (discussing Your Reality)
 
-### Expansion: Tales of Self-Care & Literature (16 topics, 2 intros, 9 farewells)
+### Expansion: Tales of Self-Care & Literature
 
 * Friends, Partners [Unlocked after Vanilla Friends topic] [Aff. Trigger = Happy]
 * Literature Club Bestie [Unlocked after Friends, Partners] [Aff. Trigger = Happy]
