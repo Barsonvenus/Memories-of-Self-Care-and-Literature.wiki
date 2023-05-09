@@ -67,11 +67,24 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 
 * Almighty [Unlocked after Vanilla God topic]
 * Difference [Aff. Trigger = Affectionate]
+ - Hmm
 * The Silent Treatment [Aff. Trigger = Affectionate]
 * Do you think you'll be recognized in my world? [Ask] 
+ - Monika's... kinda iffy about this question. Her dialogue changes past asking the first time.
+ - If you really want to see her original response, you can see her original answer about 10% of the time every time you repeat this question.
 * Last Name [Aff. Trigger = Affectionate]
 * Two Truths and a Lie [Aff. Trigger = Happy]
+ - Hmmmmmm
+ - Take Monika at face value, okay?
 * Recondite
+ - Hmmmmmmmmmmmmmmmm
+ - Respect Monika's wishes, okay?
+* Do you think you can live a technology-free life? [Ask] [Unlocked after Vanilla Monika's Body topic]
+* Alternate Body [Unlocked after Do you think you can live a technology-free life? topic]
+* So, is this a long-distance relationship? [Ask] [Aff Trigger = Love]
+* DDLC's Soundtrack [Aff Trigger = Happy]
+* Everyone's Instruments [Unlocked after DDLC's Soundtrack topic]
+* Bonus Tracks [Unlocked after DDLC's Soundtrack topic]
 
 ## _**Special Repeatable Events**_
 
@@ -110,7 +123,8 @@ These repeatable topics may not appear until you close and open MAS up again; do
 
 * Echo [Aff. Trigger = Happy] (Not implemented) 
 * Shout w/ Monika [Unlocked after Echo] (Not implemented) 
- - 8 different strong statements for Monika to yell into the void!
+ - If you feel like making noise yourself, Monika has 6 phrases of encouragement!
+ - Monika has 8 things to yell about! Which is a lot more than the usual number for people, I guess?
  - Special added dialogue for doing this within 3 minutes of booting up the game
  - Cooldown of 5 minutes
 
