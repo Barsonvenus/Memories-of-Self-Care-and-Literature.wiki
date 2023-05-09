@@ -38,7 +38,7 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 * Neologism
 * She sang a song (discussing Your Reality)
 
-# Expansion: Tales of Self-Care & Literature
+### Expansion: Tales of Self-Care & Literature
 
 * Friends, Partners [Unlocked after Vanilla Friends topic] [Aff. Trigger = Happy]
 * Literature Club Bestie [Unlocked after Friends, Partners] [Aff. Trigger = Happy]
@@ -63,7 +63,7 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 * Filling in the Blanks
 * Robotic
 
-# Expansion: Recollect Self-Care & Literature
+### Expansion: Recollect Self-Care & Literature
 
 * Almighty [Unlocked after Vanilla God topic]
 
