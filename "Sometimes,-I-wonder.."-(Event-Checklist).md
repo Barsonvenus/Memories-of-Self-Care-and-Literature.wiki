@@ -87,9 +87,21 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 * Bonus Tracks [Unlocked after DDLC's Soundtrack topic]
 
 ### TBA: Hopes of Self-Care & Literature
+
+* Night Walks
+
 ### TBA: Refine Self-Care & Literature
+
+* Rivalry
+
 ### TBA: Endure Self-Care & Literature
+
+* Meaning
+
 ### TBA: Improve Self-Care & Literature
+
+* Redo-ki
+
 ### TBA: Your Memories of Self-Care & Literature
 ### TBA: Her Memories of Self-Care & Literature
 
