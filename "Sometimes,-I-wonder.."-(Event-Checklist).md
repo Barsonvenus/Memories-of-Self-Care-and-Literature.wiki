@@ -88,7 +88,19 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 
 ### TBA: Hopes of Self-Care & Literature
 
-* Night Walks
+* Night walks
+  - dialogue changes if, well, night.
+  - also variants if male/non-binary or female
+* Playing Matchmaker
+* Playing Cupid
+* Bad advice
+* A problem with AI
+* Who's there?
+* It's a secreeetttt
+* Her script
+* Forget
+* Sequel
+* Connected
 
 ### TBA: Refine Self-Care & Literature
 
