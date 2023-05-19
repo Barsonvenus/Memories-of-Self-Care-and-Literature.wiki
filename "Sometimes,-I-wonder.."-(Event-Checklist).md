@@ -147,6 +147,10 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 ### TBA: Your Memories of Self-Care & Literature
 ### TBA: Her Memories of Self-Care & Literature
 
+* Was it strange talking with the main character? [Story Content]
+* MC's Face [Story Content]
+* Digital Safety [Story Content]
+
 ## _**Special Repeatable Events**_
 
 These events (excluding the preceding topics that unlock them) are meant to be repeated
