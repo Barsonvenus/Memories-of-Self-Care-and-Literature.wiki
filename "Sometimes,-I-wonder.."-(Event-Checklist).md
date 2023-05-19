@@ -120,10 +120,29 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 ### TBA: Endure Self-Care & Literature
 
 * Meaning
+* lol
+* Her Genre
+* Her Affection
+* Emoji
+* Last Meal
+* Cartoons
+* Comfort Food Media
+* Your... Reality
+* Memory, Personality
+* 'Healing'
+* Last Work
+* Slow Burn
+* Do you have any weird eating habits?
 
 ### TBA: Improve Self-Care & Literature
 
 * Redo-ki
+* Is that your actual school desk?
+* Am I able to send you photos or videos stored on my computer?
+* Flavour of blue
+* Bitter foods
+* What do you think technology will be like when you come to my world?
+* Can you tell when I make any physical changes to my computer?
 
 ### TBA: Your Memories of Self-Care & Literature
 ### TBA: Her Memories of Self-Care & Literature
