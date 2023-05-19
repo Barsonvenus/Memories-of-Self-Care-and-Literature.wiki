@@ -65,6 +65,7 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 
 ### TBA: Recollect Self-Care & Literature
 
+* Regardless of reality
 * Almighty [Unlocked after Vanilla God topic]
 * Difference [Aff. Trigger = Affectionate]
   - Hmm
