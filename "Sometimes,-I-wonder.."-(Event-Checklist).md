@@ -106,6 +106,16 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 ### TBA: Refine Self-Care & Literature
 
 * Rivalry
+* Literature Club Rival?
+* So who would be your Lit. Club Rival?
+* Do you believe in magic?
+* DDLC's Extended Soundtrack?
+* Hand-me-downs
+* Musicals
+* Opera
+* Ballet
+* Is it weird we talk about the other girls a lot?
+* She didn't sing a song
 
 ### TBA: Endure Self-Care & Literature
 
