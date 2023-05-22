@@ -145,6 +145,9 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 * Can you tell when I make any physical changes to my computer?
 
 ### TBA: Reflections upon Self-Care & Literature
+
+* The War of Random Noises
+
 ### TBA: Your Memories of Self-Care & Literature
 ### TBA: Her Memories of Self-Care & Literature
 
