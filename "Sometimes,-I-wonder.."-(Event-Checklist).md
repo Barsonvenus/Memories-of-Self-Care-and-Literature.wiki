@@ -224,7 +224,7 @@ These repeatable topics may not appear until you close and open MAS up again; do
   * 7 types of coffee
   * If hot chocolate has been given and the current season is winter, Monika can ask for 9 types of hot chocolate (30% chance when this farewell is seen)
 * Am I grabbing you something to drink? [Ask] [Unlocked after 'Request New Drink']
-  * Same as 'Request new drink", just able to be asked to give users a convenient option to see this text
+  * Same as 'Request new drink", just able to be asked on demand to give users a convenient option to see this text
 
 ## _**Intros:**_
 
