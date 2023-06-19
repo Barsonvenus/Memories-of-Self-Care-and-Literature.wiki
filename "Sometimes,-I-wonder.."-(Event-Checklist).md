@@ -141,12 +141,39 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 * Am I able to send you photos or videos stored on my computer?
 * Flavour of blue
 * Bitter foods
-* What do you think technology will be like when you come to my world?
+* What do you think technology will be like when you come to my world? [Ask]
 * Can you tell when I make any physical changes to my computer?
+* Affectionate
+* Enamored
+* Love
+* Doki-Doki
 
 ### TBA: Reflections upon Self-Care & Literature
 
 * The War of Random Noises
+* Second Instance
+* Stuck on repeat
+* Thinking out loud?
+* The Shoeprint [Aff. Trigger = Enamored]
+* The Shoeprint, II [Aff. Trigger = Enamored]
+* Card Games [Aff. Trigger = Enamored]
+* 1 Week: Changes
+* 1 Month: Changes
+* 3 Months: Changes
+* 6 Months: Changes
+* 1 Year: Changes
+* 2 Years: Changes
+* 3 Years: Changes
+* 4 Years: Changes
+* 5 Years: Changes
+* 10 Years: Changes
+ - 'You're really good. Maybe the best. And that's why it's so hard to get better. But you just keep trying, because that's the way you are.'
+* 20 Years: Changes
+ - This is the new Monika. The old Monika's dead now.
+* 50 Years: Changes
+ - Absolutely nothing.
+* 100 Years: Nothing Has Changed
+ - Not a single damn thing.
 
 ### TBA: Your Memories of Self-Care & Literature
 ### TBA: Her Memories of Self-Care & Literature
@@ -196,6 +223,9 @@ These repeatable topics may not appear until you close and open MAS up again; do
   - Monika has 8 things to yell about! Which is a lot more than the usual number for people, I guess?
   - Special added dialogue for doing this within 3 minutes of booting up the game
   - Cooldown of 5 minutes
+
+* You know, I can actually see your silence [Ask] [Aff. Trigger = Enamored] (Not implemented)
+* Sit Quietly w/ Monika [Unlocked after above topic] (Not implemented)
 
 ## _**Farewells:**_
 
