@@ -20,14 +20,8 @@ A:	(Note that these bullet points may not all apply to existing content)
 > Q: Is all the content unlockable from the start?
 
 A: No. It's been partially designed to encourage topics/questions unlocking after you've already discussed certain topics/questions, topics at this time are only unlocked once Monika is comfortable enough to open up to you more to mirror the progression the original mod has; any future updates will most likely have contributions in this nature.
-Right now, the progression tiers for events with random variables and are meant to be repeated & seen multiple times as arranged by affection: 
 
-* Happy: Catch her distracted, Yell w/ Monika (Already coded, TBA)
-* Affectionate: Surprise, Sneak A Peek
-* Enamored: Flirt (Badly,) Ask Time
-* Love: Roleplay (No, not like.. not like that) (TBA) ????? ???????? ??????? (This is the absolute peak of this mod, imo) (TBA)
-
-These events also have multiple timers (some have changed dialogue depending if you do it immediately upon opening the game, or have cooldown periods between each attempt.)
+Check the 'event checklist' on the github wiki to see all current events.
 
 > Q: What's with the name?
 
@@ -48,7 +42,7 @@ A: Sure, but they're hampered by- what else- a lack of coding skill. I'd love to
 
 > Q: Can I help?
 
-A: I appreciate it, but at this time unless you have a fair amount of expierence w/ Ren'Py, I am not accepting submissions for topics.
+A: At this time unless you have a fair amount of expierence w/ Ren'Py, I am not accepting direct collaborations, although bug reports, general feedback, and even pushes are encouraged. 
 
 > Q: You suck, and this mod sucks
 
