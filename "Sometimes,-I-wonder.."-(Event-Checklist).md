@@ -157,6 +157,7 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 * The Shoeprint [Aff. Trigger = Enamored]
 * The Shoeprint, II [Aff. Trigger = Enamored]
 * Card Games [Aff. Trigger = Enamored]
+* Video Game Modding [Aff. Trigger = Doki Doki]
 * 1 Week: Changes [Anniversary event]
 * 1 Month: Changes [Anniversary event]
 * 3 Months: Changes [Anniversary event]
