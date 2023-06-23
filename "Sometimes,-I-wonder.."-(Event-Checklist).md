@@ -116,6 +116,8 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 * Ballet
 * Is it weird we talk about the other girls a lot?
 * She didn't sing a song
+* What're your thoughts on the classroom now?
+  - Supports all the rooms in the Custom Room Selection Pack [Latest](https://github.com/tw4449-s-MAS-Submods/tw4449-Custom-Room-Selection-Pack-Main-Repository/releases/latest)
 
 ### TBA: Endure Self-Care & Literature
 
