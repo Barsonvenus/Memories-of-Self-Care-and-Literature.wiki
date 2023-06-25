@@ -186,6 +186,7 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 * The Shoeprint, II [Aff. Trigger = Enamored]
 * Card Games [Aff. Trigger = Enamored]
 * Video Game Modding [Aff. Trigger = Doki Doki]
+* The Quiet [Aff. Trigger = Enamored]
 
 ### TBA: Your Memories of Self-Care & Literature
 ### TBA: Her Memories of Self-Care & Literature
