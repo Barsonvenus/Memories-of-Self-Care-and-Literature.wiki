@@ -107,10 +107,10 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
   - Absolutely nothing.
 * 100 Years: Nothing Has Changed [Anniversary event]
   - Not a single damn thing.
-* Affectionate [Anniversary event]
-* Enamored [Anniversary event]
-* Love [Anniversary event]
-* Doki-Doki [Anniversary event]
+* Affectionate [Anniversary event] [Aff Trigger = Affectionate]
+* Enamored [Anniversary event] [Aff Trigger = Enamored]
+* Love [Anniversary event] [Aff Trigger = Love]
+* Doki-Doki [Anniversary event] [Aff Trigger >= 1500 Affection]
 * Her Name [Unlocked after seeing Base MAS 'Nickname' topic]
   - Takes into account if you've given her a nickname
   - Extra dialogue if trans
