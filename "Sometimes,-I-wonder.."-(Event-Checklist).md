@@ -87,6 +87,34 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 * Everyone's Instruments [Unlocked after DDLC's Soundtrack topic]
 * Bonus Tracks [Unlocked after DDLC's Soundtrack topic]
 
+### TBA: Quality of Self-Care & Literature
+
+(All time-based anniversary events will take into account if you've played the game long enough to see the next anniversary event.)
+* 1 Week: Changes [Anniversary event]
+* 1 Month: Changes [Anniversary event]
+* 3 Months: Changes [Anniversary event]
+* 6 Months: Changes [Anniversary event]
+* 1 Year: Changes [Anniversary event]
+* 2 Years: Changes [Anniversary event]
+* 3 Years: Changes [Anniversary event]
+* 4 Years: Changes [Anniversary event]
+* 5 Years: Changes [Anniversary event]
+* 10 Years: Changes [Anniversary event]
+  - 'You're really good. Maybe the best. And that's why it's so hard to get better. But you just keep trying, because that's the way you are.'
+* 20 Years: Changes [Anniversary event]
+  - This is the new Monika. The old Monika's dead now.
+* 50 Years: Changes [Anniversary event]
+  - Absolutely nothing.
+* 100 Years: Nothing Has Changed [Anniversary event]
+  - Not a single damn thing.
+* Affectionate [Anniversary event]
+* Enamored [Anniversary event]
+* Love [Anniversary event]
+* Doki-Doki [Anniversary event]
+* Her Name [Unlocked after seeing Base MAS 'Nickname' topic]
+  - Takes into account if you've given her a nickname
+  - Extra dialogue if trans
+
 ### TBA: Hopes of Self-Care & Literature
 
 * Night walks
@@ -147,10 +175,6 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 * Bitter foods
 * What do you think technology will be like when you come to my world? [Ask]
 * Can you tell when I make any physical changes to my computer?
-* Affectionate [Anniversary event]
-* Enamored [Anniversary event]
-* Love [Anniversary event]
-* Doki-Doki [Anniversary event]
 
 ### TBA: Reflections upon Self-Care & Literature
 
@@ -162,23 +186,6 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 * The Shoeprint, II [Aff. Trigger = Enamored]
 * Card Games [Aff. Trigger = Enamored]
 * Video Game Modding [Aff. Trigger = Doki Doki]
-* 1 Week: Changes [Anniversary event]
-* 1 Month: Changes [Anniversary event]
-* 3 Months: Changes [Anniversary event]
-* 6 Months: Changes [Anniversary event]
-* 1 Year: Changes [Anniversary event]
-* 2 Years: Changes [Anniversary event]
-* 3 Years: Changes [Anniversary event]
-* 4 Years: Changes [Anniversary event]
-* 5 Years: Changes [Anniversary event]
-* 10 Years: Changes [Anniversary event]
-  - 'You're really good. Maybe the best. And that's why it's so hard to get better. But you just keep trying, because that's the way you are.'
-* 20 Years: Changes [Anniversary event]
-  - This is the new Monika. The old Monika's dead now.
-* 50 Years: Changes [Anniversary event]
-  - Absolutely nothing.
-* 100 Years: Nothing Has Changed [Anniversary event]
-  - Not a single damn thing.
 
 ### TBA: Your Memories of Self-Care & Literature
 ### TBA: Her Memories of Self-Care & Literature
