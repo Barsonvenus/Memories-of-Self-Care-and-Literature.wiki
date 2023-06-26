@@ -170,6 +170,9 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 
 * Redo-ki
 * Is that your actual school desk?
+ * Unlocks 'Desk' intro
+ * Can replay for a secondary topic
+ * Will unlock a new random option for "Shout w/ Monika" and "Steal a glance"
 * Am I able to send you photos or videos stored on my computer?
 * Flavour of blue
 * Bitter foods
