@@ -143,6 +143,8 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 * Opera
 * Ballet
 * Is it weird we talk about the other girls a lot?
+* Animal Sounds in Text [Aff. Trigger = Happy]
+* The War of Animal Noises [Unlocked after Animal Sounds in Text topic]
 * She didn't sing a song
 * What're your thoughts on the classroom now?
   - If installed, has support for the [Custom Room Selection Pack](https://github.com/tw4449-s-MAS-Submods/tw4449-Custom-Room-Selection-Pack-Main-Repository); Monika will offer commentary on all the rooms offered in this submod!
