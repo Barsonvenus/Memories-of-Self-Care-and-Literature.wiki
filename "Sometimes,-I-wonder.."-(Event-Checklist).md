@@ -189,13 +189,18 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 * Second Instance
 * Stuck on repeat
 * Thinking out loud?
+* Loading
+* A Skip in Time
 * The Shoeprint [Aff. Trigger = Enamored]
 * The Shoeprint, II [Aff. Trigger = Enamored] [Unlocked after The Shoeprint topic]
   - Unlocks 'Shoeprint' intro
   - Will unlock a new random option for "Shout w/ Monika" and "Steal a glance"
 * Card Games [Aff. Trigger = Enamored]
 * Video Game Modding [Aff. Trigger = Doki Doki]
-* The Quiet [Aff. Trigger = Enamored]
+* Appreciating Quiet [Aff. Trigger = Enamored]
+* Appreciating Quiet II [Aff. Trigger = Enamored]
+* Appreciating Quiet III [Aff. Trigger = Enamored]
+* Contolism
 
 ### TBA: Your Memories of Self-Care & Literature
 ### TBA: Her Memories of Self-Care & Literature
