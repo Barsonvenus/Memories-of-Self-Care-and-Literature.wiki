@@ -314,6 +314,11 @@ These repeatable topics may not appear until you close and open MAS up again; do
 * Exile Vilify
 * BB's Theme
 
+Recollect Self-Care & Literature
+
+* Without a Weapon
+* Blister in the Sun
+
 ## _**Reacts:**_
 
 * Granblue Fantasy
