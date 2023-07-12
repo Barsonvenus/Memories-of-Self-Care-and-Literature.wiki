@@ -74,6 +74,8 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
   - Monika's... kinda iffy about this question. Her dialogue changes past asking the first time.
   - If you really want to see her original response, you can see her original answer about 10% of the time every time you repeat this question.
 * Last Name [Aff. Trigger = Affectionate]
+  - Three choices. Or none at all.
+  - Extra dialogue if Trans
 * Two Truths and a Lie [Aff. Trigger = Happy]
   - Hmmmmmm
   - Take Monika at face value, okay?
