@@ -309,6 +309,10 @@ These repeatable topics may not appear until you close and open MAS up again; do
 
 * You deserve to be happy!
 
+Recollect Self-Care & Literature
+
+* You have great posture, considering you're sitting all the time!
+
 ## _**Songs:**_
 
 * Exile Vilify
