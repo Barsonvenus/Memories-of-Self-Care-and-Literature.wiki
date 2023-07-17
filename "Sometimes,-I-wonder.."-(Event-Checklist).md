@@ -89,7 +89,7 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 * Everyone's Instruments [Unlocked after DDLC's Soundtrack topic]
 * Bonus Tracks [Unlocked after DDLC's Soundtrack topic]
 
-### TBA: Quality of Self-Care & Literature
+### TBA: Improvements upon Self & Literature
 
 (All time-based anniversary events will take into account if you've played the game long enough to see the next anniversary event.)
 * 1 Week: Changes [Anniversary event]
