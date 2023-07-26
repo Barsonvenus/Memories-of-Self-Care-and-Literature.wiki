@@ -340,6 +340,7 @@ Recollect Self-Care & Literature
 * Halo (Halo Infinite, Halo 2, Halo 3, Halo 4, Halo 5: Guardians)
 * Just Yuri (TBA)
 * Just Natsuki (TBA)
+* Memories of Self-Care & Literature (TBA)
 
 ===========
 
