@@ -15,6 +15,6 @@ SCL has a in-built achievement system to help explore and encourage going throug
 * On a Whim: Monika will unlock and lock this achievement on a whim. 50% chance every time you view the achievement menu.
 * A-Door-Able:
 * BLAHBLAHBLAH: Successfully outmaneuver Monika in the War of Random Noises 
-* 'These aren't announcements...": view all PSAs 
+* 'These aren't announcements...': view all PSAs 
 * Out of Time:
 * Achieving Accomplishments: Default, unlocked immediately. 
