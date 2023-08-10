@@ -1,4 +1,4 @@
-TBA: all info here is not finalized and reflects future content
+TBA: all info here is not finalized and reflects unimplemented future content
 
 SCL has a in-built achievement system to help explore and encourage going through SCL's topics, especially the repeatable ones. 
 
