@@ -8,9 +8,9 @@ SCL has a in-built achievement system to help explore and encourage going throug
 * Nah:
 * Shallow Blue: Win five games of chess
 * Onu!: Win five games of Nou
-* AAAAAAAAAAAA:
-* Thinks of thanking of me!:
-* Sounds of Nature?:
+* AAAAAAAAAAAA: 
+* Thinks of thanking of me!: Outcompliment Monika
+* Sounds of Nature?: 
 * Schrödinger's Desk:
 * On a Whim: Monika will unlock and lock this achievement on a whim. 50% chance every time you view the achievement menu.
 * A-Door-Able:
