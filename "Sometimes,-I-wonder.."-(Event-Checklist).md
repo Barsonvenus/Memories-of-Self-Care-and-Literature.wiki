@@ -118,6 +118,13 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
   - Extra dialogue if trans
 * Grammar Tip: The Two-Dot Ellipsis [Unlocked after Grammar Tip #10]
 
+### TBA: A Milestone of Self-Care & Literature
+
+* Bongcloud
+* Card Games
+* Achievements & Her Reality
+* 100 SCL Topics
+
 ### TBA: Hopes of Self-Care & Literature
 
 * Night walks
@@ -160,7 +167,6 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 * Meaning
 * lol
 * Her Genre
-* Her Affection
 * Emoji
 * Last Meal
 * Cartoons
