@@ -125,6 +125,7 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 * Card Games
 * Achievements & Her Reality
 * 100 SCL Topics
+  * Will generate a note in 'characters' folder
 
 ### TBA: Hopes of Self-Care & Literature
 
