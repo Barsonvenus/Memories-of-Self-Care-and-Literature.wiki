@@ -120,6 +120,7 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
 
 ### TBA: A Milestone of Self-Care & Literature
 
+* Achievements
 * Bongcloud
 * Card Games
 * Achievements & Her Reality
