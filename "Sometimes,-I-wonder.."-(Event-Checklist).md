@@ -117,6 +117,7 @@ Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 
   - Takes into account if you've given her a nickname
   - Extra dialogue if trans
 * Grammar Tip: The Two-Dot Ellipsis [Unlocked after Grammar Tip #10]
+* Her Affection
 
 ### TBA: A Milestone of Self-Care & Literature
 
