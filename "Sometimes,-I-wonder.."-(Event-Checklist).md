@@ -1,4 +1,4 @@
-Total as of 3.0: (58 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 6 Moods, 1 Compliment)
+Total as of 5.0: (101 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells, 6 Moods, 1 Compliment)
 
 ## _**Topics**_
 (Events are random by default unless specifically cited otherwise)
