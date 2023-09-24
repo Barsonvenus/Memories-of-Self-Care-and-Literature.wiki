@@ -89,7 +89,7 @@ Total as of 5.0: (101 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells,
 * Everyone's Instruments [Unlocked after DDLC's Soundtrack topic]
 * Bonus Tracks [Unlocked after DDLC's Soundtrack topic]
 
-### TBA: Improvements upon Self & Literature
+### Improvements upon Self & Literature
 
 (All time-based anniversary events will take into account if you've played the game long enough to see the next anniversary event.)
 * 1 Week: Changes [Anniversary event]
@@ -119,7 +119,7 @@ Total as of 5.0: (101 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells,
 * Grammar Tip: The Two-Dot Ellipsis [Unlocked after Grammar Tip #10]
 * Her Affection
 
-### TBA: A Milestone of Self-Care & Literature
+### A Milestone of Self-Care & Literature
 
 * Achievements
 * Bongcloud
@@ -347,9 +347,9 @@ Recollect Self-Care & Literature
 * Yakuza (Yakuza Kiwami, Yakuza Kiwami 2, Yakuza: Like A Dragon)
 * Friday Night Funkin (Friday Night Funkin, Friday Night Funkin', Doki Doki Takeover!)
 * Halo (Halo Infinite, Halo 2, Halo 3, Halo 4, Halo 5: Guardians)
-* Just Yuri (TBA)
-* Just Natsuki (TBA)
-* Memories of Self-Care & Literature (TBA)
+* Just Yuri
+* Just Natsuki
+* Memories of Self-Care & Literature
 
 ===========
 
