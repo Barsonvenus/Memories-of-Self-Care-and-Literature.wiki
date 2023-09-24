@@ -3,18 +3,18 @@ TBA: all info here is not finalized and reflects unimplemented future content
 SCL has a in-built achievement system to help explore and encourage going through SCL's topics, especially the repeatable ones. 
 
 * Accomplishing Achievements: Default, unlocked immediately
-* Quelle Surprise:
-* Casanova:
-* Nah:
+* Quelle Surprise: Sneak up on Monika and manage to surprise her in the most electrifying way possible
+* Casanova: Flirt with Monika
+* Nah: Indulge Monika in asserting her independence
 * Shallow Blue: Win five games of chess
 * Onu!: Win five games of Nou
-* AAAAAAAAAAAA: 
+* AAAAAAAAAAAA: Cause a vocal riot with Monika 
 * Thinks of thanking of me!: Outcompliment Monika
-* Sounds of Nature?: 
-* Schrödinger's Desk:
+* Sounds of Nature?: Engage in disgustingly sweet couple activity by making animal noises at each other enough for Monika to acknowledge it's embarrassing 
+* Schrödinger's Desk: Complete the philosophical saga involving Monika's Desk.
 * On a Whim: Monika will unlock and lock this achievement on a whim. 50% chance every time you view the achievement menu.
-* A-Door-Able:
+* A-Door-Able: Help Monika get out of the closet. This is not a metaphor.
 * BLAHBLAHBLAH: Successfully outmaneuver Monika in the War of Random Noises 
 * 'These aren't announcements...': view all PSAs 
-* Out of Time:
+* Out of Time: ????
 * Achieving Accomplishments: Default, unlocked immediately. 
