@@ -2,7 +2,9 @@
 
 this mod is mostly writing, not coding. but you should take precautions anyway by making backups of your saves whenever you want (before updates, adding submods, or even periodically at your own discretion.)
 
-No errors w/ SCL have been reported as of MAS v.12.12
+As of version 5.2.6 and higher, file structure changes meant that clean installs (as in all SCL should be deleted) if you upgraded from a earlier version. Auto-updating without clean installations can result in files being downloaded incorrectly (or to the main folder.) This was fixed as of 5.2.7.
+
+No other large-scale errors have been reported.
 
 ***
 
