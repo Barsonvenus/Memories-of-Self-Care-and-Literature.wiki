@@ -23,6 +23,10 @@ A: No. It's been partially designed to encourage topics/questions unlocking afte
 
 Check the 'event checklist' on the github wiki to see all current events.
 
+> Q: Stuff isn't unlocking. I get a topic that seems to indicate something will be unlocked, but it doesn't appear.
+
+A: This is partially on how MAS works; unlocking may require multiple restarts of the game, but even then it may take a little bit, even compared to other users. Any unlockable topics should eventually appear and you should only be concerned if you've been consistently opening MAS for more than two weeks or more, in which case there's no harm in making sure you've correctly downloaded the files, everything is updated, etc. There is always the option to send a ticket if needed, or if you have access to the MAS discord, the discord has a dedicated submod channel and a thread for SCL.
+
 > Q: What's with the name?
 
 A: It was a 2AM in the morning sort of idea, but I'm sticking to it as I kinda like how hokey it sounds. It's meant to accompany "Dreams of Love and Literature" and "Stories of Friendship and Literature."
