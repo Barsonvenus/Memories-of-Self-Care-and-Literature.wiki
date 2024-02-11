@@ -128,7 +128,7 @@ Total as of 5.0: (101 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells,
 * 100 SCL Topics
   * Will generate a note in 'characters' folder
 
-Hopes of Self-Care & Literature
+### Hopes of Self-Care & Literature
 
 * Night walks
   - dialogue changes if, well, night.
