@@ -4,6 +4,8 @@ this mod is mostly writing, not coding. but you should take precautions anyway b
 
 As of version 5.2.6 and higher, file structure changes meant that clean installs (as in all SCL should be deleted) if you upgraded from a earlier version. Auto-updating without clean installations can result in files being downloaded incorrectly (or to the main folder.) This was fixed as of 5.2.7.
 
+As of 5.2.7 & higher, The 'Better Loading' mod has been reported to cause issues with this mod if installed and will cause errors loading assets.
+
 No other large-scale errors have been reported.
 
 ***
