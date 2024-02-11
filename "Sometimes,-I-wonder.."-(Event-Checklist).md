@@ -128,7 +128,7 @@ Total as of 5.0: (101 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells,
 * 100 SCL Topics
   * Will generate a note in 'characters' folder
 
-### TBA: Hopes of Self-Care & Literature
+Hopes of Self-Care & Literature
 
 * Night walks
   - dialogue changes if, well, night.
@@ -142,7 +142,8 @@ Total as of 5.0: (101 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells,
 * Her script
 * Forget
 * Sequel
-* Connected
+* Omnipresence
+* Not a Fact (Part of the fact database when you ask Monika for a fun fact)
 
 ### TBA: Refine Self-Care & Literature
 
