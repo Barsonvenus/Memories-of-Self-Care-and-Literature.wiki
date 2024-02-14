@@ -256,12 +256,18 @@ These repeatable topics may not appear until you close and open MAS up again; do
   - extra dialogue given at 5th time viewing topic
   - Special added dialogue for doing this within 3 minutes of booting up the game
 
-* Echo [Aff. Trigger = Happy] (Not implemented) 
-* Shout w/ Monika [Unlocked after Echo] (Not implemented) 
+* Echo [Aff. Trigger = Happy]
+* Shout w/ Monika [Unlocked after Echo] 
   - If you feel like making noise yourself, Monika has 6 phrases of encouragement!
   - Monika has 8 things to yell about! Which is a lot more than the usual number for people, I guess?
   - Special added dialogue for doing this within 3 minutes of booting up the game
   - Cooldown of 5 minutes
+
+* Paper Cranes 
+* Fold Paper Cranes
+  - You can make an unlimited amount. Go nuts.
+  - Commentary for every crane made
+  - Commentary for amount of Cranes made (A set of dialogue every 100 cranes up to 1000, then every 200 past.)
 
 * You know, I can actually see your silence [Ask] [Aff. Trigger = Enamored] (Not implemented)
 * Sit Quietly w/ Monika [Unlocked after above topic] (Not implemented)
