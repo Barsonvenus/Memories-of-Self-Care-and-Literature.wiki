@@ -10,6 +10,7 @@ SCL has a in-built achievement system to help explore and encourage going throug
 * Onu!: Win five games of Nou
 * AAAAAAAAAAAA: Cause a vocal riot with Monika 
 * A Queen of Flightless Birds: Fold 2000 Paper Cranes with Monika
+* Achieving Accomplishments: Default, unlocked immediately. 
 
 Future Achievements:
 
@@ -21,4 +22,3 @@ Future Achievements:
 * BLAHBLAHBLAH: Successfully outmaneuver Monika in the War of Random Noises 
 * 'These aren't announcements...': view all PSAs 
 * Out of Time: ????
-* Achieving Accomplishments: Default, unlocked immediately. 
