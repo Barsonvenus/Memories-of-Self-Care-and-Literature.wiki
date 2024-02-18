@@ -12,10 +12,6 @@ DDLC+ lore is vaguely aluded to in separate files contained in the files (these 
 
 No topics currently discuss anything aluded to in DDLC+. A topic is planned briefly mentioning the soundtrack in DDLC+ (in a lore-friendly manner.)
 
-SCL's source code is viewable on Github for anybody to personally look over.
+SCL's source code is viewable on Github for anybody to personally look over and all files can be easily edited in a text editor of your choice.
 
-At this time, as I have written with DDLC+ in mind, I would not be writing thinking otherwise. Maybe as SCL's last release I may provide a stripped down version, but that would be far, far in the future.
-
-
-
-
+At this time, as I have written with DDLC+ in mind, I would not be writing in the future thinking otherwise.
