@@ -6,8 +6,8 @@ A: Yes.
 
 A:	(Note that these bullet points may not all apply to existing content)
 -	Relatively serious. Memes dank but I don't write them in for the most part
--	THere are no specific trigger warnings to give that aren't already covered by this mod/base DDLC.
-- 	I write with DDLC+ in mind; This said, you don't need to know anything about DDLC+, and you don't need to consider it important to the submod. More ordinary additions like the added soundtrack and the side stories are vaguely, vaguely alluded to but Monika will never talk about the contents of 'DDLC+' or recognize it outright. Monika is *not* aware of the meta-content of DDLC+
+-	There are no specific trigger warnings to give that aren't already covered by this mod/base DDLC.
+- 	There is a separate page detailing DDLC+ and this submod: [here](https://github.com/Barsonvenus/Memories-of-Self-Care-and-Literature/wiki/DDLC-Plus--and-this-Submod)
 -	Monika’s existence and the details of how she interacts with her world are mostly obscure. For instance, her 'sleep' is alluded to in the original game, being an unpleasant, out of body experience. 
 -	In this vein, Monika will never overtly discuss her existence in plain terms in length; she'll try to pivot the conversation in another direction if it gets too self-involved. Careful balance and tact is considered whenever she talks about ‘coding,’ the game, etc. 
 -	Monika won’t reference aspects of fandom often, if at all.
