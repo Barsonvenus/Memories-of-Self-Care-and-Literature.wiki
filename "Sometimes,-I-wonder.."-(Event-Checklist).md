@@ -145,7 +145,7 @@ Total as of 5.0: (101 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells,
 * Omnipresence
 * Not a Fact (Part of the fact database when you ask Monika for a fun fact)
 
-Refine Self-Care & Literature
+### Refine Self-Care & Literature
 
 * Rivalry
 * Literature Club Rival?
