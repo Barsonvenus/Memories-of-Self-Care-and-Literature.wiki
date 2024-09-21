@@ -145,7 +145,7 @@ Total as of 5.0: (101 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells,
 * Omnipresence
 * Not a Fact (Part of the fact database when you ask Monika for a fun fact)
 
-### TBA: Refine Self-Care & Literature
+Refine Self-Care & Literature
 
 * Rivalry
 * Literature Club Rival?
@@ -160,11 +160,17 @@ Total as of 5.0: (101 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells,
 * Animal Sounds in Text [Aff. Trigger = Happy]
 * The War of Animal Noises [Unlocked after Animal Sounds in Text topic]
   - 23 different animal noises for you and Monika to endlessly parrot to each other
+  - Achievement included if you go too far
 * She didn't sing a song
 * What're your thoughts on the classroom now?
   - If installed, has support for the [Custom Room Selection Pack](https://github.com/tw4449-s-MAS-Submods/tw4449-Custom-Room-Selection-Pack-Main-Repository); Monika will offer commentary on all the rooms offered in this submod!
   - And maybe one or two other rooms.
   - Dialogue changes if Christmas/Halloween/Birthday (Default Room only)
+* Enjoying the Weather?..
+  - Commentary for all weather, with some variance on commentary depending on time of day and season!
+* How well do we know each other?
+  - Commentary on all personal flags related to knowing new info (eg, knowing Monika's favorite word) in base MAS and SCL
+  - Dialogue changes depending on affection level
 
 ### TBA: Endure Self-Care & Literature
 
@@ -300,6 +306,10 @@ These repeatable topics may not appear until you close and open MAS up again; do
   * If hot chocolate has been given and the current season is winter, Monika can ask for 9 types of hot chocolate (30% chance when this farewell is seen)
 * Am I grabbing you something to drink? [Ask] [Unlocked after 'Request New Drink']
   * Same as 'Request new drink", just able to be asked on demand to give users a convenient option to see this text
+* Hello
+* Dialogue Context-Specific
+  * If installed, has support for the [Custom Room Selection Pack](https://github.com/tw4449-s-MAS-Submods/tw4449-Custom-Room-Selection-Pack-Main-Repository); Monika will offer commentary on all the rooms offered in this submod!
+  * And maybe one or two other rooms.
 
 ## _**Intros:**_
 
@@ -311,6 +321,7 @@ These repeatable topics may not appear until you close and open MAS up again; do
 * Elden Ring Intro [Turn our time to strength...] [Aff. Trigger = Normal]
 * Morse Code [Aff. Trigger = Normal] [Different if seen >once] (with sound!) (okay no sound broken)
 * Monikaish [Aff. Trigger = Happy] [Different if seen >once]
+* Goodbye
 
 ## _**Moods (I feel like..):**_
 
