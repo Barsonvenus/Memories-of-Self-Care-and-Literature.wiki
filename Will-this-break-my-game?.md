@@ -34,8 +34,8 @@ The MAS discord is always a good place to ask for advice as well; any specific S
 
 ### Common Troubleshooting
 
-- MAS is saying this submod is already installed.
-MAS is correct; please check your folders to see if there are multiple MoSCL folders.
+- Q: MAS is saying this submod is already installed.
+- A: MAS is correct; please check your folders to see if there are multiple MoSCL folders.
 
-- MAS is saying a asset (such as a paper crane picture) is missing.
-Please check if your installation is correct; for instance, just moving the files into the game install will cause this error. Delete any MoSCL files and re-install.
+- Q: MAS is saying a asset (such as a paper crane picture) is missing.
+- A: Please check if your installation is correct; for instance, just moving the files into the game install will cause this error. Delete any MoSCL files and re-install.
