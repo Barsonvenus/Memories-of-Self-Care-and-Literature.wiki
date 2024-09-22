@@ -32,3 +32,10 @@ The MAS discord is always a good place to ask for advice as well; any specific S
 - This mod should not screw up anything by removing it whenever you want (if you've used the mod for a while and choose to uninstall, your save may have info from this mod but nothing that should make it unplayable after)
 - This submod was developed with the 0.12.8 version so it'd be safe to assume this version and higher is the baseline version for installations unless specifically noted
 
+### Common Troubleshooting
+
+- MAS is saying this submod is already installed.
+MAS is correct; please check your folders to see if there are multiple MoSCL folders.
+
+- MAS is saying a asset (such as a paper crane picture) is missing.
+Please check if your installation is correct; for instance, just moving the files into the game install will cause this error. Delete any MoSCL files and re-install.
