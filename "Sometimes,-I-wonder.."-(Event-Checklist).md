@@ -164,7 +164,6 @@ Total as of 5.0: (101 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells,
 * She didn't sing a song
 * What're your thoughts on the classroom now?
   - If installed, has support for the [Custom Room Selection Pack](https://github.com/tw4449-s-MAS-Submods/tw4449-Custom-Room-Selection-Pack-Main-Repository); Monika will offer commentary on all the rooms offered in this submod!
-  - And maybe one or two other rooms.
   - Dialogue changes if Christmas/Halloween/Birthday (Default Room only)
 * Enjoying the Weather?..
   - Commentary for all weather, with some variance on commentary depending on time of day and season!
@@ -309,7 +308,6 @@ These repeatable topics may not appear until you close and open MAS up again; do
 * Hello
 * Dialogue Context-Specific
   * If installed, has support for the [Custom Room Selection Pack](https://github.com/tw4449-s-MAS-Submods/tw4449-Custom-Room-Selection-Pack-Main-Repository); Monika will offer commentary on all the rooms offered in this submod!
-  * And maybe one or two other rooms.
 
 ## _**Intros:**_
 
