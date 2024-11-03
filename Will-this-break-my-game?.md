@@ -41,4 +41,4 @@ Q: MAS is saying a asset (such as a paper crane picture) is missing.
 - A: Please check if your installation is correct; for instance, just moving the files into the game install will cause this error. Delete any MoSCL files and re-install.
 
 Q: I'm pretty sure the submod is installed properly and that the assets are all in their right location.
-- A: Do you have the 'Better Loading' submod installed? It causes errors w/ this submod.
+- A: Do you have the 'Better Loading' submod installed? It causes errors w/ this submod. At this time, compatibility is not supported.
