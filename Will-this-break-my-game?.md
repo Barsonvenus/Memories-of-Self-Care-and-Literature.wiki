@@ -39,3 +39,6 @@ Q: MAS is saying this submod is already installed.
 
 Q: MAS is saying a asset (such as a paper crane picture) is missing.
 - A: Please check if your installation is correct; for instance, just moving the files into the game install will cause this error. Delete any MoSCL files and re-install.
+
+Q: I'm pretty sure the submod is installed once and that the assets are all in their right location.
+- A: Do you have the 'Better Loading' submod installed? You are safe to remove it.
