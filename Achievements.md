@@ -11,12 +11,12 @@ SCL has a in-built achievement system to help explore and encourage going throug
 * AAAAAAAAAAAA: Cause a vocal riot with Monika 
 * A Queen of Flightless Birds: Fold 2000 Paper Cranes with Monika
 * Sounds of Nature?: Repeat you and Monika exchanging a set of animal noises fifty times in a row
+* Thinks of thanking of me!: Outcompliment Monika
 * On a Whim: Monika will unlock and lock this achievement on a whim. 50% chance every time you view the achievement menu.
 * Achieving Accomplishments: Default, unlocked immediately. 
 
 Future Achievements:
 
-* Thinks of thanking of me!: Outcompliment Monika
 * Schrödinger's Desk: Complete the philosophical saga involving Monika's Desk.
 * A-Door-Able: Help Monika get out of the closet. This is not a metaphor.
 * BLAHBLAHBLAH: Successfully outmaneuver Monika in the War of Random Noises 
