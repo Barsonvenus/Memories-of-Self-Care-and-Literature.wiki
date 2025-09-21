@@ -171,7 +171,7 @@ Total as of 5.0: (101 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells,
   - Commentary on all personal flags related to knowing new info (eg, knowing Monika's favorite word) in base MAS and SCL
   - Dialogue changes depending on affection level
 
-### TBA: Endure Self-Care & Literature
+### Endure Self-Care & Literature
 
 * Meaning
 * lol
@@ -187,7 +187,8 @@ Total as of 5.0: (101 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells,
 * Slow Burn
 * Do you have any weird eating habits?
 
-### TBA: Improve Self-Care & Literature
+### TBA: Echoing Self-Care & Literature
+(Chibika's word of the day - **_Counsel_**)
 
 * Redo-ki
 * Is that your actual school desk?
@@ -198,7 +199,17 @@ Total as of 5.0: (101 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells,
 * Flavour of blue
 * Bitter foods
 * What do you think technology will be like when you come to my world? [Ask]
-* Can you tell when I make any physical changes to my computer?
+* Can you tell when I make any physical changes to my computer? [Ask]
+  - Multiple repeatable topics
+* Tragedy & Comedy
+* Do you have a favorite font?
+* Variety in Literature
+* The Fifth Member
+* Empty Words
+* ? ? ???
+* ? ????
+* ? ?? ?
+* ? ? ?? ?
 
 ### TBA: Reflections upon Self-Care & Literature
 
@@ -276,6 +287,8 @@ These repeatable topics may not appear until you close and open MAS up again; do
 
 * You know, I can actually see your silence [Ask] [Aff. Trigger = Enamored] (Not implemented)
 * Sit Quietly w/ Monika [Unlocked after above topic] (Not implemented)
+  - Over 35+ flavor text commentary
+  - Dialogue changes if accessed >= 5 minutes of booting up the game
 
 ## _**Farewells:**_
 
@@ -308,6 +321,8 @@ These repeatable topics may not appear until you close and open MAS up again; do
 * Hello
 * Dialogue Context-Specific
   * If installed, has support for the [Custom Room Selection Pack](https://github.com/tw4449-s-MAS-Submods/tw4449-Custom-Room-Selection-Pack-Main-Repository); Monika will offer commentary on all the rooms offered in this submod!
+* Super Special Bye
+* Fare thee well
 
 ## _**Intros:**_
 
@@ -320,6 +335,15 @@ These repeatable topics may not appear until you close and open MAS up again; do
 * Morse Code [Aff. Trigger = Normal] [Different if seen >once] (with sound!) (okay no sound broken)
 * Monikaish [Aff. Trigger = Happy] [Different if seen >once]
 * Goodbye
+* Sign Language
+* Scots Gaelic / Dying Language
+* Chibika [Aff. Trigger = Love] [Different if seen >once] 
+* English
+* Desk [Unlocked after 'Is that your actual school desk?' topic]
+* Odd Questions [Aff. Trigger = Affectionate]
+* Spec Lookup [Aff. Trigger = Affectionate]
+ - 8 Randomized Options
+
 
 ## _**Moods (I feel like..):**_
 
@@ -350,6 +374,11 @@ Recollect Self-Care & Literature
 * Without a Weapon
 * Blister in the Sun
 
+Echoing Self-Care & Literature
+
+* Earth Voices
+* Row Row Row Your Boat
+
 ## _**Reacts:**_
 
 * Granblue Fantasy
@@ -366,6 +395,12 @@ Recollect Self-Care & Literature
 * Just Yuri
 * Just Natsuki
 * Memories of Self-Care & Literature
+* Wuthering Waves
+* Silent Hill
+* Gundam
+* Genshin Impact ('Genshin' also accepted)
+* Honkai Star Rail ('Star Rail' also accepted)
+* Skyrim
 
 ===========
 
