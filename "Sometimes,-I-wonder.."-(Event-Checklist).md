@@ -321,7 +321,7 @@ These repeatable topics may not appear until you close and open MAS up again; do
 * Hello
 * Dialogue Context-Specific
   * If installed, has support for the [Custom Room Selection Pack](https://github.com/tw4449-s-MAS-Submods/tw4449-Custom-Room-Selection-Pack-Main-Repository); Monika will offer commentary on all the rooms offered in this submod!
-* Super Special Bye
+* Super special bye
 * Fare thee well
 
 ## _**Intros:**_
@@ -342,7 +342,7 @@ These repeatable topics may not appear until you close and open MAS up again; do
 * Desk [Unlocked after 'Is that your actual school desk?' topic]
 * Odd Questions [Aff. Trigger = Affectionate]
 * Spec Lookup [Aff. Trigger = Affectionate]
- - 8 Randomized Options
+  - 8 Randomized Options
 
 
 ## _**Moods (I feel like..):**_
