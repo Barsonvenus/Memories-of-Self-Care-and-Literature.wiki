@@ -163,7 +163,7 @@ Total as of 5.0: (101 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells,
   - Achievement included if you go too far
 * She didn't sing a song
 * What're your thoughts on the classroom now?
-  - If installed, has support for the [Custom Room Selection Pack](https://github.com/tw4449-s-MAS-Submods/tw4449-Custom-Room-Selection-Pack-Main-Repository); Monika will offer commentary on all the rooms offered in this submod!
+  - If installed, has support for the entire [Custom Room Selection Pack](https://github.com/tw4449-s-MAS-Submods/tw4449-Custom-Room-Selection-Pack-Main-Repository)
   - Has custom commentary for every room provided in the [SCL Room Pack](https://github.com/Barsonvenus/Memories-of-Self-Care-and-Literature/releases/tag/Rooms)
   - Has custom commentary for crunchy_meringue's [Rooftop Pool](https://www.reddit.com/r/MASFandom/comments/1d67bim/%F0%93%82%83_0agepoyosummertime_rooftop_pool_megapack/)
   - Dialogue changes if Christmas/Halloween/Birthday (Default Room only)
