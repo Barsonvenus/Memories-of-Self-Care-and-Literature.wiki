@@ -187,7 +187,7 @@ Total as of 5.0: (101 topics, 2 songs, 11 Window Reacts, 8 Intros, 19 Farewells,
 * Slow Burn
 * Do you have any weird eating habits?
 
-### TBA: Echoing Self-Care & Literature
+### Echoing Self-Care & Literature
 (Chibika's word of the day - **_Counsel_**)
 
 * Redo-ki
